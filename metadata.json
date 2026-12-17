@@ -1,0 +1,6 @@
+{
+  "name": "TinyVM",
+  "description": "Interactive Tiny Virtual Machine for Intermediate Code Execution, bytecode assembly, step-by-step register/memory debugging, and high-level IR compilation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
